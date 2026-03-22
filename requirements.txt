@@ -1,0 +1,15 @@
+numpy
+scipy
+netCDF4
+matplotlib
+cartopy
+xarray
+pandas
+scikit-learn
+xgboost
+joblib
+statsmodels
+mpi4py
+wrf-python
+pyproj
+seaborn
